@@ -1,0 +1,27 @@
+{
+ "title": "Stop the rain",
+ "words": "Thali prices",
+ "what": ["Paint drought on India and watch dinner shrink.", "It shows what rain and fuel prices do to the cost of one home-cooked thali, using real prices, real rainfall and no AI."],
+ "pictures": [
+  {"src": "shots/cover.jpg", "say": "A country gone dry"},
+  {"src": "shots/2026.jpg", "say": "The real 2026"},
+  {"src": "shots/onion.jpg", "say": "Onions hate surprises"},
+  {"src": "shots/proof.jpg", "say": "Sixteen paise off"}
+ ],
+ "use": ["Drag on the map to stop the rain.", "Press Play 2026 to replay the real failed monsoon.", "Fill the empty plate, one guess at a time.", "Draw a year of prices and try to beat the engine."],
+ "built": ["The recipe was never published, so it was worked out. Crisil sometimes says what share of the thali one food was. Share, cost and retail price give the grams. Every other month then became a test, and the plate landed within 16 paise on average.", "Each state's rain counts by how much of a crop it grows. Dry and wet months are measured separately, and any effect that could be luck is pulled towards zero.", "The steel plate, every grain of rice and the flame are drawn by code. There are no model files or photos."],
+ "stack": [
+  {"name": "three.js", "why": "draws the steel thali, the food and the light"},
+  {"name": "Plain JavaScript and SVG", "why": "the engine, the powder map and the chalk charts"},
+  {"name": "Python, pandas, shapely", "why": "cleans the data and fits the engine once, offline"},
+  {"name": "GitHub Pages", "why": "serves it with no server"}
+ ],
+ "research": [
+  {"text": "Crisil's monthly thali cost is the yardstick the plate is checked against.", "source": "Crisil, Roti Rice Rate", "url": "https://www.crisil.com/"},
+  {"text": "The idea of measuring food prices by the plate.", "source": "Economic Survey 2019-20, Thalinomics", "url": "https://www.indiabudget.gov.in/budget2020-21/economicsurvey/doc/vol1chapter/echap11_vol1.pdf"},
+  {"text": "Which states grow the tomatoes, and when onions and potatoes are harvested.", "source": "National Horticulture Board, February 2020 report", "url": "https://nhb.gov.in/"},
+  {"text": "Which states grow the onions.", "source": "Department of Agriculture, 2024", "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/aug/doc202487368901.pdf"}
+ ],
+ "limits": ["Knowing the rain does not improve the forecast of the whole plate. The time of year does most of the work.", "Export bans, duties and heat are not modelled.", "Only 16 monsoons have detailed prices, so the sizes are uncertain.", "Not yet tried on a real phone."],
+ "know": ["The flame can cost more than the rice.", "Too much rain hurts onions as badly as too little.", "When tomatoes hit ₹110, wait. They fall."]
+}

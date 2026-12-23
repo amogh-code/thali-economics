@@ -1,0 +1,133 @@
+{
+ "tomato": {
+  "src": "NHB monthly report Feb 2020, 2019-20 expected",
+  "w": {
+   "Madhya Pradesh": 2582,
+   "Andhra Pradesh": 2169,
+   "Karnataka": 2131,
+   "Gujarat": 1382,
+   "Tamil Nadu": 1378,
+   "Odisha": 1304,
+   "West Bengal": 1271,
+   "Maharashtra": 965,
+   "Bihar": 964,
+   "Haryana": 734,
+   "Telangana": 623,
+   "Uttar Pradesh": 514
+  }
+ },
+ "onion": {
+  "src": "Dept of Agriculture, average 2021-22 to 2023-24",
+  "w": {
+   "Maharashtra": 11435,
+   "Madhya Pradesh": 4723,
+   "Karnataka": 2361,
+   "Gujarat": 2220,
+   "Rajasthan": 1565,
+   "Bihar": 1369,
+   "West Bengal": 891,
+   "Andhra Pradesh": 731,
+   "Uttar Pradesh": 532,
+   "Haryana": 531,
+   "Tamil Nadu": 524,
+   "Chhattisgarh": 387,
+   "Odisha": 369,
+   "Punjab": 254,
+   "Telangana": 135
+  }
+ },
+ "rice": {
+  "src": "Dept of Agriculture district crop statistics, average 2018-19 to 2022-23",
+  "w": {
+   "Uttar Pradesh": 16677,
+   "West Bengal": 16528,
+   "Punjab": 13376,
+   "Telangana": 12763,
+   "Odisha": 9942,
+   "Chhattisgarh": 8876,
+   "Andhra Pradesh": 8587,
+   "Madhya Pradesh": 8572,
+   "Bihar": 7218,
+   "Tamil Nadu": 7148,
+   "Haryana": 5356,
+   "Assam": 5259,
+   "Jharkhand": 4296,
+   "Karnataka": 4196,
+   "Maharashtra": 3373,
+   "Gujarat": 2107
+  },
+  "irrigated_pct": 57
+ },
+ "wheat": {
+  "src": "Dept of Agriculture district crop statistics, average 2018-19 to 2022-23",
+  "w": {
+   "Uttar Pradesh": 37571,
+   "Madhya Pradesh": 33292,
+   "Punjab": 16901,
+   "Rajasthan": 12194,
+   "Haryana": 11479,
+   "Bihar": 6434,
+   "Gujarat": 3892,
+   "Maharashtra": 1912
+  },
+  "irrigated_pct": 91
+ },
+ "tur": {
+  "src": "Dept of Agriculture district crop statistics, average 2018-19 to 2022-23",
+  "w": {
+   "Maharashtra": 1198,
+   "Karnataka": 1078,
+   "Uttar Pradesh": 352,
+   "Gujarat": 275,
+   "Jharkhand": 250,
+   "Telangana": 247,
+   "Madhya Pradesh": 215,
+   "Andhra Pradesh": 79,
+   "Tamil Nadu": 49
+  },
+  "irrigated_pct": 4
+ },
+ "gram": {
+  "src": "Dept of Agriculture district crop statistics, average 2018-19 to 2022-23",
+  "w": {
+   "Madhya Pradesh": 3429,
+   "Maharashtra": 2345,
+   "Rajasthan": 2188,
+   "Gujarat": 1142,
+   "Uttar Pradesh": 834,
+   "Karnataka": 549,
+   "Andhra Pradesh": 456,
+   "Jharkhand": 286,
+   "Chhattisgarh": 249,
+   "Telangana": 211
+  },
+  "irrigated_pct": 34
+ },
+ "potato": {
+  "src": "Dept of Agriculture district crop statistics, average 2018-19 to 2022-23",
+  "w": {
+   "Uttar Pradesh": 19429,
+   "West Bengal": 13214,
+   "Gujarat": 3855,
+   "Bihar": 2394,
+   "Madhya Pradesh": 1344,
+   "Assam": 797,
+   "Haryana": 486
+  }
+ },
+ "mustard": {
+  "src": "Dept of Agriculture district crop statistics, average 2018-19 to 2022-23",
+  "w": {
+   "Rajasthan": 5479,
+   "Madhya Pradesh": 1408,
+   "Haryana": 1341,
+   "Uttar Pradesh": 1233,
+   "West Bengal": 750,
+   "Gujarat": 478,
+   "Jharkhand": 279,
+   "Assam": 197,
+   "Bihar": 97
+  },
+  "irrigated_pct": 76
+ }
+}
