@@ -1,6 +1,7 @@
 {
  "title": "Stop the rain",
  "words": "Thali prices",
+ "play": "play.html",
  "what": ["Paint drought on India and watch dinner shrink.", "It shows what rain and fuel prices do to the cost of one home-cooked thali, using real prices, real rainfall and no AI."],
  "pictures": [
   {"src": "shots/cover.jpg", "say": "A country gone dry"},

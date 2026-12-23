@@ -46,3 +46,7 @@ python3 -m http.server
 Retail prices: Department of Consumer Affairs, partly through the World Food Programme price file (CC BY 3.0 IGO) and the OpenDataChennai and ICTD IIT Delhi collections. Rain: India Meteorological Department gauges and NASA GPM IMERG. Crops: Department of Agriculture, National Horticulture Board. Fuel: Petroleum Planning and Analysis Cell. Benchmark: Crisil Roti Rice Rate. Borders: DataMeet (CC BY 4.0). Font: Anek (SIL OFL). 3D: three.js (MIT).
 
 Code: MIT, © 2026 Amogh Sai Krishnan.
+
+## The start page
+
+`index.html` is the start page: what this is, how to use it, then Start. The project itself is `play.html` beside it. The start page is written by [`start/make.mjs`](https://github.com/amogh-code/amogh-code.github.io/tree/main/start) in the home page repo, so change it there. Links with a `?` or `#` skip straight to `play.html`.

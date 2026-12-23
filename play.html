@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Stop the rain: what weather and fuel do to one meal</title>
+<meta name="description" content="Paint rain and drought on India and watch a real thali shrink. Real prices, no AI. Built by Amogh Sai Krishnan.">
+<meta name="author" content="Amogh Sai Krishnan">
+<meta property="og:title" content="Stop the rain">
+<meta property="og:description" content="Paint drought on India. Watch dinner shrink.">
+<meta property="og:image" content="https://amogh-code.github.io/thali-economics/shots/cover.jpg">
+<meta name="theme-color" content="#3c120d">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="vendor/anek-latin-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-mode="kitchen">
+<canvas id="floor" aria-hidden="true"></canvas>
+<div id="tags"></div>
+<nav aria-label="Ways to play">
+  <button data-go="kitchen" aria-pressed="true">Kitchen</button>
+  <button data-go="learn" aria-pressed="false">Fill the plate</button>
+  <button data-go="beat" aria-pressed="false">Beat the engine</button>
+  <button data-go="proof" aria-pressed="false">Proof</button>
+</nav>
+<h1 id="say">Stop the rain.</h1>
+<div id="bill" aria-live="polite"></div>
+<main id="board"></main>
+<script src="app.js" type="module"></script>
+<script src="https://amogh-code.github.io/signature.js" data-ink="light" defer></script>
+<noscript>This page draws everything in your browser, so it needs JavaScript.</noscript>
+</body>
+</html>
